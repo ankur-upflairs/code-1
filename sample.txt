@@ -1,3 +1,11 @@
 Get-ChildItem -Recurse -File -Include *.js,*.ts,*.mjs,*.cjs |
 Where-Object { $_.FullName -notmatch 'node_modules|\.git' } |
 Select-String -Pattern 'process\.env\.'
+
+
+
+jwt_secret 
+4a0a81cf72e61a0cb63b102a94ec9a27bd13fe7ace30161089f1ef3aba3920c94593ea899bb3a37894f4ba4de0a42d6d
+-------------------
+otp_secret
+1085788360cf1bd4f6bd34dfe6037da0ef23259bf4bb52e4b363ea3839f1cb5660198f7ecdcb5329ffc184077479e2f7
