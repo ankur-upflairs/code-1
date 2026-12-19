@@ -1,0 +1,3 @@
+Get-ChildItem -Recurse -File -Include *.js,*.ts,*.mjs,*.cjs |
+Where-Object { $_.FullName -notmatch 'node_modules|\.git' } |
+Select-String -Pattern 'process\.env\.'
