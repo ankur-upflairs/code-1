@@ -15,6 +15,8 @@ RUN if [ -f package-lock.json ]; then \
 # Copy application source
 COPY . .
 
+RUN mkdir -p /app/uploads && chown -R node:node /app
+
 # Run as non-root user
 USER node
 
