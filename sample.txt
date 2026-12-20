@@ -9,3 +9,18 @@ jwt_secret
 -------------------
 otp_secret
 1085788360cf1bd4f6bd34dfe6037da0ef23259bf4bb52e4b363ea3839f1cb5660198f7ecdcb5329ffc184077479e2f7
+{
+  "_id": {
+    "$oid": "71ebc844d8a6d28e0981cb30"
+  },
+  "email": "rocky252897@gmail.com",
+  "passwordHash": "$2a$12$Z8jx61zndKpC.hSjwKpnVu7KNrddj8146b2kNdCI6TOGWAiw9/qnK",
+  "role": "super",
+  "status": "active",
+  "createdAt": {
+    "$date": "2026-12-20T08:45:15.190Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-20T08:45:15.190Z"
+  }
+}
