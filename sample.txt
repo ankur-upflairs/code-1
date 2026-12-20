@@ -24,3 +24,4 @@ otp_secret
     "$date": "2026-12-20T08:45:15.190Z"
   }
 }
+BINANCE_CREDENTIAL_ENCRYPTION_KEY=kPchdg1bRUBrTfJsNzw6u0zIsusysgd83n75qUujRFw=
